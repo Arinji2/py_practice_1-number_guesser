@@ -6,9 +6,12 @@ def main():
 
     userAnswer = 0;
 
-    while userAnswer != randomNumber:
-        print("Enter your guess")
-        userAnswer = int(input())
+    while True:
+        try:
+            userAnswer = int(input("Enter your guess: "))
+        except ValueError:
+            print("Please enter a valid number.")
+            continue
         if userAnswer > randomNumber: 
             print("Your answer is high, go lower :D")
         elif userAnswer < randomNumber: 
