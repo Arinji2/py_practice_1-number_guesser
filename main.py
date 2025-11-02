@@ -16,6 +16,8 @@ def main():
         else:
             print("Answer Matched <3. Good shit")
             break
-main()
+
+if __name__ == "__main__":
+    main()
 
 
