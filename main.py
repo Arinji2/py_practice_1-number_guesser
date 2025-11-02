@@ -1,7 +1,7 @@
 #Random Number Guesser
 import random
 def main():
-    randomNumber = abs(random.randint(1, 100))
+    randomNumber = random.randint(1, 100)
     print(randomNumber)
 
     userAnswer = 0;
